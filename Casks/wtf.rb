@@ -1,6 +1,6 @@
 cask "wtf" do
-  version "0.0.4"
-  sha256 "19defc9d9c3a816b9ed3e68ca54cdb3e37facef3a87f787ff74bed7031fdf4ad"
+  version "0.0.5"
+  sha256 "02559b702d4e7668a6c2e4635db922b52e7e44a26fb21d52a4b94d294776dffb"
 
   url "https://github.com/ryukzak/wtf/archive/refs/tags/v#{version}.tar.gz"
   name "wtf"
