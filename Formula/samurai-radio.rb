@@ -1,8 +1,8 @@
 class SamuraiRadio < Formula
   desc "Local 1930s AM radio station: music plus AI-written news in an original announcer voice"
   homepage "https://github.com/ryukzak/samurai-radio"
-  url "https://github.com/ryukzak/samurai-radio/archive/refs/tags/v0.0.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  url "https://github.com/ryukzak/samurai-radio/archive/refs/tags/v0.0.1.tar.gz"
+  sha256 "ca4316fd856f608ab4ee7691e3d26412bce1694c1682f1a12d552519f7f0c30e"
   head "https://github.com/ryukzak/samurai-radio.git", branch: "master"
   license "BSD-3-Clause"
 
